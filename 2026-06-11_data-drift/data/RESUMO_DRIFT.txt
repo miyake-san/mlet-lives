@@ -1,0 +1,13 @@
+Total de linhas:           1,000,000
+  referencia:              500,000
+  producao:                500,000
+
+DRIFT MARGINAL (Aula 02) - medias por periodo:
+  idade            ref= 40.04  prod= 35.44
+  taxa_utilizacao  ref= 0.301  prod= 0.435
+  score_credito    ref= 670.7  prod= 616.2
+  inadimplencia    ref= 25.9%  prod= 36.2%
+
+DRIFT MULTIVARIADO (Aula 04) - inversao de correlacao renda~idade:
+  corr(renda, idade) ref=+0.466   prod=-0.175
+  media renda        ref=  5208.2  prod=  4985.1  (marginal ~estavel)
