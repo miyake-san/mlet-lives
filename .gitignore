@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Data File 
+2026-06-11_data-drift/data/credito_drift.parquet
